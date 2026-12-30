@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مهارات التسويق — رحلة الفاينل</title>
+<meta name="theme-color" content="#0e1116">
+<link rel="manifest" href="./manifest.json">
+<style>
+:root{
+--bg:#0e1116; --bg2:#151a21; --card:#1b212a; --card2:#222a35; --line:#2c3542;
+--txt:#eef2f6; --dim:#9fb0c0; --acc:#e26a4c; --acc2:#f2b544; --ok:#39b97a; --bad:#e05555; --gold:#f2b544;
+--r:14px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+background:radial-gradient(120% 60% at 50% -10%, color-mix(in srgb, var(--acc) 18%, transparent), transparent 60%),var(--bg);
+color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+line-height:1.65;font-size:16px;padding-bottom:90px;
+}
+a{color:var(--acc2);text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(14,17,22,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topin{max-width:760px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px}
+.logo{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center;font-size:20px;flex:0 0 auto}
+.titles{flex:1;min-width:0}
+.t1{font-weight:800;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.t2{font-size:11.5px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.xp{font-size:12px;font-weight:800;color:var(--gold);background:rgba(242,181,68,.12);border:1px solid rgba(242,181,68,.3);padding:5px 9px;border-radius:999px;white-space:nowrap}
+h1{font-size:22px;margin:18px 0 6px}
+h2{font-size:18px;margin:22px 0 8px}
+h3{font-size:16px;margin:16px 0 6px;color:var(--acc2)}
+p{margin:8px 0}
+.small{font-size:13px;color:var(--dim)}
+.hero{background:linear-gradient(160deg,color-mix(in srgb,var(--acc) 20%,var(--card)),var(--card));border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:14px 0}
+.hero b{color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.chap{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:13px;display:flex;gap:11px;align-items:flex-start;cursor:pointer;transition:.15s}
+.chap:active{transform:scale(.99)}
+.chap .ico{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:var(--card2);flex:0 0 auto}
+.chap .nm{font-weight:800;font-size:14.5px}
+.chap .sub{font-size:11.5px;color:var(--dim);margin-top:2px}
+.bar{height:6px;border-radius:99px;background:#00000055;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--acc2));border-radius:99px}
+.btn{display:inline-block;border:0;border-radius:12px;padding:12px 18px;font-size:15px;font-weight:800;font-family:inherit;
+background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0b0f14;cursor:pointer}
+.btn.ghost{background:var(--card2);color:var(--txt);border:1px solid var(--line)}
+.btn.small{padding:8px 13px;font-size:13px;border-radius:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:15px;margin:12px 0}
+ul.notes{margin:8px 0;padding-inline-start:20px}
+ul.notes li{margin:6px 0}
+.formula{background:#0a0d12;border:1px solid var(--line);border-right:4px solid var(--acc);border-radius:10px;padding:10px 12px;margin:10px 0;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;direction:ltr;text-align:left;overflow-x:auto}
+.en{direction:ltr;display:inline-block;unicode-bidi:isolate;font-weight:700;color:#fff}
+.tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:99px;background:var(--card2);color:var(--dim);border:1px solid var(--line);margin-inline-start:6px}
+.tag.src{color:var(--gold);border-color:rgba(242,181,68,.3);background:rgba(242,181,68,.08)}
+.files{margin:10px 0}
+.file{display:flex;gap:8px;align-items:center;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card2);margin:6px 0;font-size:13.5px}
+.file .fn{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.q{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:15px;margin:12px 0}
+.qtext{font-size:15.5px;font-weight:700;margin-bottom:10px;unicode-bidi:plaintext}
+.opt{unicode-bidi:plaintext;display:block;width:100%;text-align:right;background:var(--card2);border:1px solid var(--line);color:var(--txt);
+border-radius:11px;padding:11px 13px;margin:7px 0;font-size:14.5px;font-family:inherit;cursor:pointer;transition:.12s}
+.opt:active{transform:scale(.995)}
+.opt.correct{border-color:var(--ok);background:rgba(57,185,122,.16)}
+.opt.wrong{border-color:var(--bad);background:rgba(224,85,85,.14)}
+.opt[disabled]{opacity:.85;cursor:default}
+.exp{display:none;margin-top:10px;padding:11px;border-radius:11px;background:#0a0d12;border:1px solid var(--line);font-size:13.8px}
+.exp{unicode-bidi:plaintext}
+.exp.show{display:block}
+.exp .ok{color:var(--ok);font-weight:800}
+.exp .no{color:var(--bad);font-weight:800}
+.navrow{display:flex;gap:9px;margin-top:12px;flex-wrap:wrap}
+.pill{font-size:12px;color:var(--dim);background:var(--card2);border:1px solid var(--line);border-radius:99px;padding:4px 10px}
+.footnav{position:fixed;bottom:0;left:0;right:0;background:rgba(14,17,22,.95);border-top:1px solid var(--line);backdrop-filter:blur(8px);z-index:30}
+.footin{max-width:760px;margin:0 auto;display:flex}
+.footin button{flex:1;background:none;border:0;color:var(--dim);font-family:inherit;font-size:11.5px;padding:9px 4px 11px;cursor:pointer}
+.footin button.on{color:var(--acc2)}
+.footin button b{display:block;font-size:18px;line-height:1.2;font-weight:400}
+.score{font-size:44px;font-weight:900;color:var(--acc2);text-align:center;margin:8px 0}
+.center{text-align:center}
+.hide{display:none!important}
+.warn{background:rgba(224,85,85,.12);border:1px solid rgba(224,85,85,.35);border-radius:12px;padding:11px;font-size:13.5px;margin:12px 0}
+</style>
+</head>
+<body>
+<header class="top"><div class="topin">
+  <div class="logo" id="logo">🎯</div>
+  <div class="titles"><div class="t1" id="t1">مهارات التسويق — رحلة الفاينل</div><div class="t2" id="t2">Fall 2026-2027 · د. هدى المغربي · 4 فصول + 79 سؤال من ملفاتك</div></div>
+  <div class="xp" id="xp">0 XP</div>
+</div></header>
+
+<main class="wrap" id="app"></main>
+
+<nav class="footnav"><div class="footin">
+  <button id="navHome" onclick="go('home')"><b>🏠</b>العوالم</button>
+  <button id="navExam" onclick="startExam()"><b>📝</b>امتحان</button>
+  <button id="navWrong" onclick="go('wrong')"><b>🎯</b>الأخطاء</button>
+  <button id="navAbout" onclick="go('about')"><b>ℹ️</b>المصدر</button>
+</div></nav>
+
+<script>
+const D = {"course": "GEN401 · Marketing Skills", "title": "مهارات التسويق — رحلة الفاينل", "sub": "Fall 2026-2027 · د. هدى المغربي · 4 فصول + 79 سؤال من ملفاتك", "about": "الموقع ده مبني على ملفات المادة اللي على DULMS: شرائح الفصول الأربعة، وملف المراجعة النهائي (MCQ & T/F) اللي فيه 67 سؤال بإجاباتها، ومراجعة الفصل الرابع. كل سؤال مكتوب جانبه مصدره، وكل شرح مبني على كلام المحاضرة نفسه — مفيش حاجة من برة المادة. الشرح بالعربي والمصطلحات بالإنجليزي زي ما هي في الشرائح.", "chapters": [{"id": "c1", "name": "مقدمة في التسويق", "ico": "🎯", "sub": "Ch1 · Introduction to Marketing", "body": "\n<p><b>التسويق<\/b> (<span class=\"en\">Marketing<\/span>) مش بيع ولا إعلان. التعريف اللي في المحاضرة:<\/p>\n<div class=\"formula\">Marketing is a process by which companies understand customer needs, create value for customers, and build strong customer relationships to capture value from customers in return.<\/div>\n<p>يعني العملية كلها ماشية في دايرة: تفهم احتياج العميل → تخلق له قيمة → تبني علاقة → تاخد قيمة منه في المقابل (فلوس، ولاء، تكرار شراء).<\/p>\n<h3>الفرق بين التلاتة (سؤال بييجي كتير)<\/h3>\n<ul class=\"notes\">\n<li><b>البيع<\/b> (<span class=\"en\">Selling<\/span>) = صفقة، رسالته \"اشتري ده!\" — transaction.<\/li>\n<li><b>الإعلان<\/b> (<span class=\"en\">Advertising<\/span>) = تواصل، رسالته \"بص على ده!\" — communication.<\/li>\n<li><b>التسويق<\/b> (<span class=\"en\">Marketing<\/span>) = عميل + قيمة، رسالته \"إنت محتاج إيه؟\".<\/li>\n<\/ul>\n<h3>احتياجات ورغبات وطلبات<\/h3>\n<div class=\"formula\">Needs → Wants → Demands<\/div>\n<ul class=\"notes\">\n<li><b>الحاجة<\/b> (<span class=\"en\">Need<\/span>): حالة نقص — محتاج مواصلات.<\/li>\n<li><b>الرغبة<\/b> (<span class=\"en\">Want<\/span>): الشكل اللي الحاجة بتاخده حسب الثقافة والشخصية — عايز عربية.<\/li>\n<li><b>الطلب<\/b> (<span class=\"en\">Demand<\/span>): رغبة مدعومة بقدرة شرائية — عايز تويوتا ومعايا فلوسها.<\/li>\n<\/ul>\n<h3>مصطلحات لازم تحفظها<\/h3>\n<ul class=\"notes\">\n<li><b>Market offerings<\/b>: خليط من منتجات وخدمات ومعلومات وتجارب بيتقدم للسوق عشان يشبع حاجة أو رغبة.<\/li>\n<li><b>Marketing myopia<\/b>: إنك تركز على الرغبات الموجودة بس وتغفل الحاجة الحقيقية اللي تحتها (مثال: سكة حديد فكرت نفسها \"قطر\" مش \"نقل\").<\/li>\n<li><b>Customer value &amp; satisfaction<\/b>: القيمة والرضا اللي العميل بيقيس بيهم هل يستاهل يشتري منك تاني.<\/li>\n<li><b>Exchange<\/b>: الحصول على شيء مرغوب مقابل شيء بتقدمه.<\/li>\n<li><b>Market<\/b>: مجموعة المشترين الحاليين والمحتملين لمنتج أو خدمة.<\/li>\n<\/ul>\n<h3>STP — قلب الاستراتيجية<\/h3>\n<div class=\"formula\">Segmentation → Targeting → Positioning<\/div>\n<ul class=\"notes\">\n<li><b>Segmentation<\/b>: تقسم السوق لمجموعات ليها احتياجات متشابهة.<\/li>\n<li><b>Targeting<\/b>: تختار المجموعة اللي هتركز عليها.<\/li>\n<li><b>Positioning<\/b>: تحدد إزاي عايز البراند يتحسس في دماغ العميل.<\/li>\n<\/ul>\n<p><b>Demarketing<\/b>: تسويق بهدف تقليل الطلب (مؤقت أو دائم) — مش تدميره، لكن تقليله أو تحويله.<\/p>\n<p><b>Value proposition<\/b>: مجموعة المنافع أو القيم اللي الشركة بتوعد بتوصيلها للعميل.<\/p>\n<h3>خمس توجيهات للإدارة التسويقية<\/h3>\n<ul class=\"notes\">\n<li><b>Production concept<\/b>: العميل بيفضل المنتج المتاح أو الرخيص → ركّز على الإنتاج والتوزيع.<\/li>\n<li><b>Product concept<\/b>: العميل بيفضل الأعلى جودة وأداء ومميزات → حسّن المنتج باستمرار.<\/li>\n<li><b>Selling concept<\/b>: العميل مش هيشتري كفاية غير لو عملت مجهود بيع وترويج كبير.<\/li>\n<li><b>Marketing concept<\/b>: النجاح في إنك تعرف احتياجات السوق المستهدف وتوصل الرضا أحسن من المنافس.<\/li>\n<li><b>Societal marketing concept<\/b>: توازن بين احتياجات العميل، أرباح الشركة، مصلحة العميل على المدى الطويل، ومصلحة المجتمع.<\/li>\n<\/ul>\n<h3>الخطة والـ 4Ps<\/h3>\n<p><b>Marketing mix<\/b> = الأدوات الأربعة: <span class=\"en\">Product, Price, Place, Promotion<\/span>. و<b>Integrated marketing program<\/b> = خطة شاملة بتوصل القيمة للعميل اللي اخترته.<\/p>\n<div class=\"warn\"><b>فخاخ الامتحان:<\/b> التسويق ≠ البيع. الـ <b>People<\/b> مش من الـ 4Ps (دي بتاعة الـ 7Ps في الخدمات). الـ <b>Demarketing<\/b> مش بيزود الطلب. الـ <b>Needs<\/b> حالة نقص، الـ <b>Wants<\/b> شكل الحاجة، الـ <b>Demands<\/b> رغبة + فلوس.<\/div>\n", "files": [{"n": "Chapter-1 Introduction to marketing skills.pdf", "u": "https://dulms.deltauniv.edu.eg/ELearning/StudentElearning"}, {"n": "Final_Revision (MCQ & T or F) Marketing Skills Fall 2026-2027.pdf", "u": "https://dulms.deltauniv.edu.eg/ELearning/StudentElearning"}], "q": [{"t": "The selling concept assumes customers will buy without promotion.", "o": ["False", "True"], "a": 0, "e": "عكس الصح: الـ selling concept بيفترض إن العميل مش هيشتري كفاية غير لو عملت مجهود بيع وترويج كبير.", "src": "Final Revision · Ch1"}, {"t": "Target marketing involves deciding which market segments the company will focus on.", "o": ["False", "True"], "a": 1, "e": "الـ targeting هو اختيار الشريحة اللي هتركز عليها بعد التقسيم.", "src": "Final Revision · Ch1"}, {"t": "A value proposition is the benefits a company promises to deliver.", "o": ["False", "True"], "a": 1, "e": "ده تعريف الـ value proposition بالحرف: المنافع أو القيم اللي الشركة بتوعد بيها.", "src": "Final Revision · Ch1"}, {"t": "Market segmentation refers to:", "o": ["Choosing the price of a product", "Dividing the market into groups of customers", "Promoting a product through advertising", "Reducing demand temporarily"], "a": 1, "e": "التقسيم = تقسيم السوق لمجموعات عملاء ليها احتياجات متشابهة.", "src": "Final Revision · Ch1"}, {"t": "Customer value and satisfaction are core marketing concepts.", "o": ["False", "True"], "a": 1, "e": "من المفاهيم الأساسية الخمسة في المحاضرة.", "src": "Final Revision · Ch1"}, {"t": "Market offerings include:", "o": ["Prices only", "Products only", "Products, services, information, or experiences", "Services only"], "a": 2, "e": "العرض السوقي خليط من منتجات وخدمات ومعلومات وتجارب.", "src": "Final Revision · Ch1"}, {"t": "The societal marketing concept asks companies to consider consumers' needs, company profits, and:", "o": ["Consumers' long-term and society's long-run interests", "Only competitors' prices", "Only product availability", "Only short-term sales"], "a": 0, "e": "المفهوم المجتمعي بيوازن بين العميل والأرباح ومصلحة العميل طويلة الأمد ومصلحة المجتمع.", "src": "Final Revision · Ch1"}, {"t": "The product concept emphasizes continuous product improvements and product quality, performance, and features.", "o": ["False", "True"], "a": 1, "e": "ده تعريف الـ product concept بالحرف.", "src": "Final Revision · Ch1"}, {"t": "Which of the following is NOT one of the four Ps of the marketing mix?", "o": ["People", "Price", "Product", "Promotion"], "a": 0, "e": "الـ 4Ps هي Product, Price, Place, Promotion. الـ People من الـ 7Ps بتاعة الخدمات.", "src": "Final Revision · Ch1"}, {"t": "Exchange is:", "o": ["Advertising a product", "Buying without paying", "Giving products for free", "Obtaining a desired object from someone by offering something in return"], "a": 3, "e": "الـ exchange = الحصول على شيء مرغوب مقابل شيء بتقدمه.", "src": "Final Revision · Ch1"}, {"t": "Demarketing aims to increase demand permanently.", "o": ["False", "True"], "a": 0, "e": "الـ demarketing بيقلل الطلب (مؤقت أو دائم) أو بيحوّله — مش بيزوده.", "src": "Final Revision · Ch1"}, {"t": "In marketing, wants are best described as:", "o": ["Benefits promised by a company", "States of deprivation", "The form needs take as shaped by culture and personality", "Wants backed by buying power"], "a": 2, "e": "الرغبة = الشكل اللي الحاجة بتاخده حسب الثقافة والشخصية. الأول هو value proposition، والتاني need، والرابع demand.", "src": "Final Revision · Ch1"}, {"t": "Marketing myopia means:", "o": ["Focusing on future opportunities", "Focusing only on existing wants and losing sight of underlying needs", "Increasing production", "Studying competitors"], "a": 1, "e": "الـ myopia = التركيز على الرغبات الحالية وإغفال الحاجة الحقيقية تحتها.", "src": "Final Revision · Ch1"}, {"t": "A customer wants to buy a specific car and has enough money to purchase it. This is an example of:", "o": ["A demand", "A market offering", "A need", "An exchange"], "a": 0, "e": "رغبة + قدرة شرائية = demand.", "src": "Final Revision · Ch1"}, {"t": "Marketing is only about selling products.", "o": ["False", "True"], "a": 0, "e": "التسويق أوسع من البيع: فهم الاحتياج وخلق قيمة وبناء علاقة.", "src": "Final Revision · Ch1"}, {"t": "Which marketing management orientation assumes that consumers favor products that are available or highly affordable?", "o": ["Product concept", "Production concept", "Selling concept", "Societal marketing concept"], "a": 1, "e": "الـ production concept = التوافر والسعر المنخفض.", "src": "Final Revision · Ch1"}, {"t": "Marketing is a process by which companies:", "o": ["Create value for customers and build relationships", "Increase advertising only", "Reduce production costs", "Sell products only"], "a": 0, "e": "ده تعريف التسويق في المحاضرة.", "src": "Final Revision · Ch1"}, {"t": "An integrated marketing program is a comprehensive plan that communicates and delivers the intended value to chosen customers.", "o": ["False", "True"], "a": 1, "e": "ده تعريفها بالحرف.", "src": "Final Revision · Ch1"}, {"t": "A market is:", "o": ["Only competitors", "Only current buyers", "Only sellers", "The set of actual and potential buyers of a product or service"], "a": 3, "e": "السوق = المشترين الحاليين والمحتملين.", "src": "Final Revision · Ch1"}, {"t": "Positioning is deciding how a brand should be perceived by its target customers.", "o": ["False", "True"], "a": 1, "e": "ده تعريف الـ positioning في الـ STP.", "src": "Final Revision · Ch1"}]}, {"id": "c2", "name": "البيئة التسويقية", "ico": "🌍", "sub": "Ch2 · The Marketing Environment (Micro + Macro)", "body": "\n<p><b>البيئة التسويقية<\/b> (<span class=\"en\">Marketing Environment<\/span>) = الفاعلون والقوى اللي برة الشركة وبتأثر على قدرتها إنها تبني وتحافظ على علاقات ناجحة مع العملاء.<\/p>\n<div class=\"formula\">Microenvironment = actors close to the company<br>Macroenvironment = larger societal forces<\/div>\n<h3>1) البيئة الصغرى (Microenvironment) — 6 فاعلين<\/h3>\n<ul class=\"notes\">\n<li><b>The company<\/b>: الإدارة العليا، المالية، البحث والتطوير، المشتريات، التشغيل، المحاسبة.<\/li>\n<li><b>Suppliers<\/b>: بيوفروا الموارد — بيتعاملوا كشركاء لتقديم قيمة للعميل.<\/li>\n<li><b>Marketing intermediaries<\/b>: بيساعدوا في الترويج والبيع والتوزيع — <b>Resellers<\/b> (جملة وتجزئة)، <b>Physical distribution firms<\/b> (تخزين ونقل)، <b>Marketing service agencies<\/b> (بحوث، وكالات إعلان، ميديا)، <b>Financial intermediaries<\/b> (بنوك، تأمين، شركات تمويل).<\/li>\n<li><b>Customers<\/b>: خمس أنواع سوق (تحت).<\/li>\n<li><b>Competitors<\/b>: لازم تكسب ميزة بتموضع عرضك ضدهم.<\/li>\n<li><b>Publics<\/b>: أي جماعة ليها مصلحة أو تأثير — مالية، إعلامية، حكومية، جمعيات، محلية، الجمهور العام، داخلية.<\/li>\n<\/ul>\n<h3>أنواع أسواق العملاء — فخ كبير<\/h3>\n<div class=\"formula\">Consumer · Business · Reseller · Government · International<\/div>\n<ul class=\"notes\">\n<li><b>Consumer market<\/b>: أفراد وأسر بيشتروا للاستهلاك الشخصي.<\/li>\n<li><b>Business market<\/b>: بيشتري لمعالجة إضافية أو استخدام في الإنتاج.<\/li>\n<li><b>Reseller market<\/b>: بيشتري عشان يبيع تاني بمكسب (صيدلية بتشتري 1000 علبة).<\/li>\n<li><b>Government market<\/b>: خدمات عامة أو تحويل لجهات محتاجة.<\/li>\n<li><b>International market<\/b>: المشتري في بلد تاني. ملاحظة المحاضرة: الدولي بيوصف <b>فين<\/b> المشتري، لكن consumer/business/reseller/government بيوصفوا <b>مين<\/b> و<b>ليه<\/b> بيشتري.<\/li>\n<\/ul>\n<h3>2) البيئة الكبرى (Macroenvironment) — 6 قوى<\/h3>\n<ul class=\"notes\">\n<li><b>Demographic<\/b>: دراسة السكان (حجم، كثافة، مكان، سن، نوع، مهنة). الناس بيعملوا الأسواق.<\/li>\n<li><b>Economic<\/b>: القوة الشرائية وأنماط الإنفاق — التضخم يقلل الإنفاق على الرفاهية → <b>Value marketing<\/b>: أحسن قيمة وسعر عادل للعميل الحذر.<\/li>\n<li><b>Natural<\/b>: الموارد الطبيعية — نقص المواد الخام، تلوث أكتر، تدخل حكومي أكتر، استراتيجيات مستدامة، تسويق أخضر.<\/li>\n<li><b>Technological<\/b>: أقوى قوة مغيّرة — ليها آثار إيجابية وسلبية (الإنترنت، الطب، الأسلحة، الاتصالات).<\/li>\n<li><b>Political<\/b>: قوانين وجهات حكومية وجماعات ضغط — بتزيد الحماية للشركات والمستهلكين والمجتمع.<\/li>\n<li><b>Cultural<\/b>: مؤسسات وقوى بتأثر على القيم والتصورات والسلوك.<\/li>\n<\/ul>\n<h3>الأجيال (بتيجي كسؤال)<\/h3>\n<ul class=\"notes\">\n<li><b>Baby boomers<\/b>: 1946–1964 — خدمات التقاعد والسفر المريح.<\/li>\n<li><b>Generation X<\/b>: 1965–1976 — البنوك المريحة والخدمات الموثوقة.<\/li>\n<li><b>Millennials / Gen Y<\/b>: 1981–1996 — حجز السفر أونلاين وتطبيقات توصيل الأكل.<\/li>\n<li><b>Generation Z<\/b>: 1997–2012 — خدمات الموبايل والسوشيال ميديا (فيديوهات قصيرة، streaks).<\/li>\n<li><b>Generation Alpha<\/b>: 2010–2024 — تطبيقات تعليمية وتعلم تفاعلي.<\/li>\n<\/ul>\n<p><b>Generational marketing<\/b>: التقسيم بنمط الحياة/المرحلة الحياتية بدل السن المجرد.<\/p>\n<h3>القيم: أساسية وثانوية<\/h3>\n<ul class=\"notes\">\n<li><b>Core beliefs &amp; values<\/b>: ثابتة جدًا، بتنتقل من الأهل وتتعزز بالمدرسة والدين والشركات والحكومة.<\/li>\n<li><b>Secondary beliefs<\/b>: قابلة للتغيير أكتر.<\/li>\n<\/ul>\n<div class=\"warn\"><b>فخاخ:<\/b> المناخ/التكنولوجيا/القوانين دي <b>ماكرو<\/b> مش مايكرو. الموردون والعملاء والمنافسون <b>مايكرو<\/b>. التكنولوجيا مش إيجابية بس — ليها سلبيات. القيم الأساسية هي الثابتة، والثانوية هي المتغيرة.<\/div>\n", "files": [{"n": "Ch2- Marketing Environment-- Part 1.pdf", "u": "https://dulms.deltauniv.edu.eg/ELearning/StudentElearning"}, {"n": "Ch2- Marketing Environment--Part 2.pdf", "u": "https://dulms.deltauniv.edu.eg/ELearning/StudentElearning"}, {"n": "Ch2: The Marketing Environment record 1 (محاضرة مسجلة)", "u": "https://dulms.deltauniv.edu.eg/ELearning/StudentElearning"}], "q": [{"t": "Which of the following is NOT an actor in the company's microenvironment?", "o": ["Climate", "Competitors", "Customers", "Suppliers"], "a": 0, "e": "المناخ من البيئة الكبرى (natural environment)، مش فاعل في البيئة الصغرى.", "src": "Final Revision · Ch2"}, {"t": "The microenvironment includes suppliers, customers, competitors, and publics.", "o": ["False", "True"], "a": 1, "e": "دول فعلًا من فاعليها الستة.", "src": "Final Revision · Ch2"}, {"t": "Suppliers are considered part of the company's macroenvironment.", "o": ["False", "True"], "a": 0, "e": "الموردون في البيئة الصغرى.", "src": "Final Revision · Ch2"}, {"t": "Marketing intermediaries help companies promote, sell, and distribute their products to final buyers.", "o": ["False", "True"], "a": 1, "e": "ده تعريفهم.", "src": "Final Revision · Ch2"}, {"t": "Financial intermediaries only help companies advertise their products.", "o": ["False", "True"], "a": 0, "e": "الوسطاء الماليون (بنوك، ائتمان، تأمين) بيموّلوا الصفقات ويأمّنوا المخاطر، مش إعلانات.", "src": "Final Revision · Ch2"}, {"t": "Suppliers are treated as partners mainly to:", "o": ["Control customers", "Increase competition", "Provide customer value", "Replace marketing intermediaries"], "a": 2, "e": "بيتعاملوا كشركاء عشان يوفروا قيمة للعميل.", "src": "Final Revision · Ch2"}, {"t": "A business market buys goods and services mainly for:", "o": ["Further processing or use in production", "Personal consumption", "Public services only", "Reselling at a profit only"], "a": 0, "e": "سوق الأعمال بيشتري للمعالجة أو الإنتاج.", "src": "Final Revision · Ch2"}, {"t": "Physical distribution firms help the company to:", "o": ["Conduct market research", "Create advertisements", "Finance transactions", "Stock and move goods to their final destination"], "a": 3, "e": "التخزين والنقل من نقطة الإنتاج للوجهة النهائية.", "src": "Final Revision · Ch2"}, {"t": "Which of the following is part of the company's internal environment?", "o": ["Competitors", "Customers", "Media publics", "Top management"], "a": 3, "e": "الإدارة العليا من داخل الشركة (company actor).", "src": "Final Revision · Ch2"}, {"t": "Which of the following is an example of a reseller?", "o": ["Advertising agency", "Bank", "Insurance company", "Wholesaler"], "a": 3, "e": "الجملة والتجزئة هما الـ resellers.", "src": "Final Revision · Ch2"}, {"t": "Resellers include wholesalers and retailers.", "o": ["False", "True"], "a": 1, "e": "ده تعريفهم في المحاضرة.", "src": "Final Revision · Ch2"}, {"t": "Financial intermediaries include:", "o": ["Banks, credit companies, and insurance companies", "Only competitors", "Customers and competitors", "Media and local publics"], "a": 0, "e": "دول الوسطاء الماليون.", "src": "Final Revision · Ch2"}, {"t": "Consumer markets consist of individuals and households that buy goods and services for personal consumption.", "o": ["False", "True"], "a": 1, "e": "ده تعريفها.", "src": "Final Revision · Ch2"}, {"t": "What does the microenvironment consist of?", "o": ["Actors close to the company that affect its ability to serve customers", "International economic forces", "Larger societal forces only", "Political and cultural forces only"], "a": 0, "e": "البيئة الصغرى = الفاعلون القريبون من الشركة.", "src": "Final Revision · Ch2"}, {"t": "Competitors are not part of the company's microenvironment.", "o": ["False", "True"], "a": 0, "e": "المنافسون من فاعليها الأساسيين.", "src": "Final Revision · Ch2"}, {"t": "Marketing intermediaries help the company to:", "o": ["Manage employees", "Produce raw materials", "Promote, sell, and distribute its products", "Set government policies"], "a": 2, "e": "الترويج والبيع والتوزيع للعملاء النهائيين.", "src": "Final Revision · Ch2"}, {"t": "Suppliers mainly:", "o": ["Buy products for personal consumption", "Control government regulations", "Create public services", "Provide resources to produce goods and services"], "a": 3, "e": "وظيفتهم توفير الموارد.", "src": "Final Revision · Ch2"}, {"t": "Which of the following is a marketing service agency?", "o": ["Advertising agency", "Bank", "Insurance company", "Retailer"], "a": 0, "e": "وكالات الإعلان والبحوث والميديا والاستشارات هي marketing service agencies.", "src": "Final Revision · Ch2"}, {"t": "A pharmacy buys 1,000 boxes of medicine to sell to patients. This is a:", "o": ["Business market", "Consumer market", "Government market", "Reseller market"], "a": 3, "e": "بيشتري عشان يبيع تاني بمكسب = reseller.", "src": "Final Revision · Ch2"}, {"t": "Publics are groups that have an actual or potential interest in or impact on an organization's ability to achieve its objectives.", "o": ["False", "True"], "a": 1, "e": "ده تعريفهم بالحرف.", "src": "Final Revision · Ch2"}]}, {"id": "c3", "name": "التخطيط الاستراتيجي", "ico": "🧭", "sub": "Ch3 · Strategic Planning & the Business Portfolio", "body": "\n<p><b>التخطيط الاستراتيجي<\/b> (<span class=\"en\">Strategic planning<\/span>) = عملية تطوير والحفاظ على <b>توافق استراتيجي<\/b> بين أهداف الشركة وقدراتها وفرص السوق.<\/p>\n<div class=\"formula\">Strategic fit = Goals + Capabilities + Market opportunities<\/div>\n<h3>خطوات التخطيط — أول خطوة هي الأشهر في الأسئلة<\/h3>\n<ul class=\"notes\">\n<li><b>1. تحديد رسالة الشركة<\/b> (<span class=\"en\">Defining the company mission<\/span>) — إحنا مين وبنعمل إيه وليه.<\/li>\n<li>2. تصميم محفظة الأعمال (<span class=\"en\">business portfolio<\/span>).<\/li>\n<li>3. تخطيط استراتيجيات التسويق ووظائف التسويق.<\/li>\n<\/ul>\n<p><b>Mission statement<\/b> بتوصف <b>غرض<\/b> المنظمة (purpose) — مش جدول يومي ولا أسعار منافسين.<\/p>\n<p>الرسالة الجيدة: واقعية، محددة، مناسبة لبيئة السوق، بتعكس الكفاءات المميزة، وبتحفّز.<\/p>\n<h3>محفظة الأعمال و BCG<\/h3>\n<p><b>Business portfolio<\/b> = مجموعة الأعمال والمنتجات اللي بتكوّن الشركة. تخطيط المحفظة = تحليل الحالي وتشكيل المستقبل.<\/p>\n<div class=\"formula\">Stars = high growth + high share → استثمر بقوة<br>Question marks = high growth + low share → استثمر أو تخلَّص<br>Cash cows = low growth + high share → بتموّل النجوم<br>Dogs (Pets) = low growth + low share → أعِد تموضعها أو وقف الاستثمار<\/div>\n<h3>استراتيجيات المحفظة الأربعة<\/h3>\n<div class=\"formula\">Build · Hold · Harvest · Divest<\/div>\n<p><b>Build<\/b> = هدفها زيادة الحصة السوقية. <b>Harvest<\/b> = حصاد الكاش. <b>Divest<\/b> = التخلص. <b>Hold<\/b> = الحفاظ على الحصة.<\/p>\n<h3>استراتيجيات النمو (Ansoff) — مصفوفة بتتسأل كتير<\/h3>\n<ul class=\"notes\">\n<li><b>Market penetration<\/b>: منتجات موجودة + أسواق موجودة (بيع أكتر لنفس العملاء).<\/li>\n<li><b>Product development<\/b>: منتجات جديدة أو معدّلة + أسواق موجودة.<\/li>\n<li><b>Market development<\/b>: منتجات موجودة + أسواق جديدة.<\/li>\n<li><b>Diversification<\/b>: منتجات جديدة + أسواق جديدة.<\/li>\n<\/ul>\n<h3>الـ 4Ps والـ 4Cs<\/h3>\n<div class=\"formula\">Product → Customer solution · Price → Customer cost · Place → Convenience · Promotion → Communication<\/div>\n<h3>وظائف الإدارة التسويقية<\/h3>\n<p><b>Analysis<\/b> · Planning · Implementation · Control. الـ <b>Marketing control<\/b> بيقيّم النتائج ويقارن بالأهداف ويدعم إجراءات تصحيحية.<\/p>\n<div class=\"warn\"><b>فخاخ:<\/b> أول خطوة = تحديد الرسالة (مش تصميم المحفظة). Price = Customer <b>cost<\/b> مش solution. Promotion = Communication مش cost. الـ Dogs هي اللي low/low.<\/div>\n", "files": [{"n": "Chapter 3 - Strategic_Planning- Part 1.pdf", "u": "https://dulms.deltauniv.edu.eg/ELearning/StudentElearning"}, {"n": "Chapter 3- Strategic_Planning_Part_2.pdf", "u": "https://dulms.deltauniv.edu.eg/ELearning/StudentElearning"}], "q": [{"t": "Which BCG category is described as having low market growth and low market share?", "o": ["Cash Cows", "Dogs (Pets)", "Question Marks", "Stars"], "a": 1, "e": "الـ Dogs (Pets) = نمو منخفض وحصة منخفضة.", "src": "Final Revision · Ch3"}, {"t": "Which growth strategy offers new or modified products to current markets?", "o": ["Harvest", "Market development", "Market penetration", "Product development"], "a": 3, "e": "منتج جديد + سوق موجود = product development.", "src": "Final Revision · Ch3"}, {"t": "Which portfolio strategy aims to increase market share?", "o": ["Build", "Divest", "Harvest", "Hold"], "a": 0, "e": "الـ Build هدفه زيادة الحصة السوقية.", "src": "Final Revision · Ch3"}, {"t": "In the BCG matrix, Stars have high market growth and high relative market share.", "o": ["False", "True"], "a": 1, "e": "ده تعريف الـ Stars.", "src": "Final Revision · Ch3"}, {"t": "Which is the first step in strategic planning?", "o": ["Defining the company mission", "Designing the business portfolio", "Planning marketing strategies", "Setting sales prices"], "a": 0, "e": "أول خطوة = تحديد رسالة الشركة.", "src": "Final Revision · Ch3"}, {"t": "Which of the following is a marketing management function?", "o": ["Accounting", "Analysis", "Manufacturing", "Recruitment"], "a": 1, "e": "الوظائف: تحليل، تخطيط، تنفيذ، رقابة.", "src": "Final Revision · Ch3"}, {"t": "A business portfolio is the collection of businesses and products that make up a company.", "o": ["False", "True"], "a": 1, "e": "ده تعريفها.", "src": "Final Revision · Ch3"}, {"t": "In the 4Cs framework, Promotion corresponds to Customer Cost.", "o": ["False", "True"], "a": 0, "e": "Promotion = Communication. الـ Price هو اللي = Customer cost.", "src": "Final Revision · Ch3"}, {"t": "A good market-oriented mission should be realistic, specific, fit the market environment, reflect distinctive competencies, and be motivating.", "o": ["False", "True"], "a": 1, "e": "دي مواصفات الرسالة الجيدة في المحاضرة.", "src": "Final Revision · Ch3"}, {"t": "Marketing control evaluates results, checks performance against goals, and supports corrective actions.", "o": ["False", "True"], "a": 1, "e": "ده دور الـ marketing control.", "src": "Final Revision · Ch3"}, {"t": "Which BCG category has high market growth but low relative market share?", "o": ["Cash Cows", "Dogs", "Question Marks", "Stars"], "a": 2, "e": "نمو عالي وحصة قليلة = question marks.", "src": "Final Revision · Ch3"}, {"t": "A mission statement describes the organization's:", "o": ["Competitors' prices", "Daily schedule", "Product packaging", "Purpose"], "a": 3, "e": "الرسالة بتوصف الغرض (purpose).", "src": "Final Revision · Ch3"}, {"t": "Selling existing products to current customers in current markets is:", "o": ["Diversification", "Market development", "Market penetration", "Product development"], "a": 2, "e": "نفس المنتج ونفس السوق = penetration.", "src": "Final Revision · Ch3"}, {"t": "Market development means finding new markets for existing products.", "o": ["False", "True"], "a": 1, "e": "منتج موجود + سوق جديد.", "src": "Final Revision · Ch3"}, {"t": "In the 4Ps-to-4Cs comparison, Price corresponds to:", "o": ["Communication", "Convenience", "Customer cost", "Customer solution"], "a": 2, "e": "Price = Customer cost. Product = solution، Place = convenience، Promotion = communication.", "src": "Final Revision · Ch3"}, {"t": "Cash Cows have low market growth and high relative market share.", "o": ["False", "True"], "a": 1, "e": "ده تعريفها، وبتموّل النجوم.", "src": "Final Revision · Ch3"}, {"t": "Diversification involves new products for new markets.", "o": ["False", "True"], "a": 1, "e": "جديد × جديد.", "src": "Final Revision · Ch3"}, {"t": "Strategic planning is the process of developing and maintaining a strategic fit between:", "o": ["Employees and suppliers", "Goals, capabilities and market opportunities", "Sales and advertising", "Prices and costs"], "a": 1, "e": "التوافق الاستراتيجي بين الأهداف والقدرات وفرص السوق.", "src": "Final Revision · Ch3"}, {"t": "Business portfolio planning involves analyzing the current portfolio and shaping the future portfolio.", "o": ["False", "True"], "a": 1, "e": "ده تعريف تخطيط المحفظة.", "src": "Final Revision · Ch3"}, {"t": "The four elements of the marketing mix are Product, Place, Promotion, and Price.", "o": ["False", "True"], "a": 1, "e": "دول الـ 4Ps.", "src": "Final Revision · Ch3"}]}, {"id": "c4", "name": "أدوات التسويق الإبداعي", "ico": "💡", "sub": "Ch4 · Tools of Creative Marketing & Digital Advertising", "body": "\n<p>الفصل ده عن <b>الإعلان الرقمي<\/b> (<span class=\"en\">Digital advertising<\/span>) والاستراتيجيات الإبداعية.<\/p>\n<div class=\"formula\">Digital advertising = marketing through online channels (websites, mobile, social media) — text, image, audio, video<\/div>\n<p>أهدافها زي الإعلان التقليدي: زيادة المبيعات، تكرار الشراء، الوعي بالبراند — بس أدواتها رقمية.<\/p>\n<h3>مزايا الإعلان الرقمي<\/h3>\n<ul class=\"notes\">\n<li><b>Flexibility<\/b>: سهل وسريع الإنشاء، سهل التغيير <b>والإعلان شغال<\/b>، تعديل على حسب الأداء، ميزانية واستهداف مرن، ورخيص للمشاريع الصغيرة.<\/li>\n<li><b>Precision<\/b>: بيظهر في وسائط كتيرة، وبيستهدف جمهور محدد بدقة.<\/li>\n<\/ul>\n<h3>Owned / Paid / Earned<\/h3>\n<ul class=\"notes\">\n<li><b>Owned media<\/b>: صفحتك وموقعك والنشرة البريدية.<\/li>\n<li><b>Paid media<\/b>: بتدفع للمنصة تعرض إعلانك.<\/li>\n<li><b>Earned media<\/b>: العملاء بيتكلموا عنك (بوستات، تقييمات).<\/li>\n<\/ul>\n<h3>مهام الإعلان<\/h3>\n<p>يعرّف ويوعّي · يبني أو يعزز الاتجاهات · يقنع بالشراء (الوعي لوحده مش كفاية) · يذكّر (\"إحنا لسه موجودين\") · يزود الطلب · يزود المبيعات · يعزز صورة المنظمة.<\/p>\n<h3>عملية إنشاء الإعلان<\/h3>\n<div class=\"formula\">Core message (Value proposition / USP) → adapt to media → publish → targeting (audience + stage in buying process + channel)<\/div>\n<h3>10 استراتيجيات تسويق إبداعي (بأمثلتها من المحاضرة)<\/h3>\n<ul class=\"notes\">\n<li><b>UGC<\/b> — محتوى المستخدمين: GoPro #GoProMovement.<\/li>\n<li><b>Influencer collaborations<\/b> — Daniel Wellington.<\/li>\n<li><b>Interactive experiences<\/b> — تطبيق IKEA Place.<\/li>\n<li><b>Guerrilla marketing<\/b> — أساليب غير متوقعة ورخيصة: إعلانات IKEA في محطات الباص.<\/li>\n<li><b>Experiential marketing<\/b> — تجارب حقيقية: فعاليات Red Bull.<\/li>\n<li><b>Emotional storytelling<\/b> — حملة Nike \"Dream Crazy\".<\/li>\n<li><b>Content marketing<\/b> — Blendtec \"Will It Blend?\".<\/li>\n<li><b>Personalization<\/b> — توصيات أمازون.<\/li>\n<li><b>Cause-related marketing<\/b> — Patagonia \"Worn Wear\".<\/li>\n<li><b>Exclusivity &amp; scarcity<\/b> — إصدارات Supreme المحدودة.<\/li>\n<\/ul>\n<h3>الـ 7Ps في التسويق الرقمي<\/h3>\n<p>الـ 4Ps + <b>People, Process, Physical evidence<\/b>. الإعلان أساسًا جزء من <b>Promotion<\/b>.<\/p>\n<div class=\"warn\"><b>فخاخ:<\/b> الإعلان الرقمي <b>سهل<\/b> التعديل مش صعب. الإعلان مش وعي بس — لازم يقنع. التسويق الرقمي <b>أكثر<\/b> ديناميكية من التقليدي. Earned ≠ Paid.<\/div>\n", "files": [{"n": "Chapter_4_Tools_of Creative Marketing.pdf", "u": "https://dulms.deltauniv.edu.eg/ELearning/StudentElearning"}, {"n": "Ch4: Tools of Creative Marketing record (محاضرة مسجلة)", "u": "https://dulms.deltauniv.edu.eg/ELearning/StudentElearning"}, {"n": "Marketing Skills- Midterm Research.pdf", "u": "https://dulms.deltauniv.edu.eg/ELearning/StudentElearning"}], "q": [{"t": "In the 7Ps marketing mix, advertising is mainly part of:", "o": ["Physical evidence", "Place", "Product", "Promotion"], "a": 3, "e": "الإعلان أداة ترويج.", "src": "Final Revision · Ch4"}, {"t": "What should be identified when planning an advertisement's targeting?", "o": ["Only the advertisement's colors", "The company's office location only", "The number of employees in the company", "The target audience and their stage in the buying process"], "a": 3, "e": "الاستهداف بيحدد الجمهور ومرحلته في عملية الشراء والقناة.", "src": "Final Revision · Ch4"}, {"t": "Digital advertising allows businesses to target specific audience groups.", "o": ["False", "True"], "a": 1, "e": "دي ميزة الـ precision.", "src": "Final Revision · Ch4"}, {"t": "Earned media includes customers posting about a business or writing positive reviews.", "o": ["False", "True"], "a": 1, "e": "ده تعريف الـ earned media.", "src": "Final Revision · Ch4"}, {"t": "Advertising is intended only to create awareness and never to persuade customers to buy.", "o": ["False", "True"], "a": 0, "e": "المحاضرة بتقول صريح: الوعي لوحده مش كفاية، لازم تقنع.", "src": "Final Revision · Ch4"}, {"t": "Which of the following is a key advantage of digital advertising?", "o": ["Ads cannot be changed after publication", "Campaigns can be adjusted while they are running", "It only reaches local audiences", "Its performance cannot be measured"], "a": 1, "e": "المرونة: تعديل الحملة وهي شغالة.", "src": "Final Revision · Ch4"}, {"t": "Digital advertisements are difficult to edit once a campaign is live.", "o": ["False", "True"], "a": 0, "e": "العكس: سهل التعديل.", "src": "Final Revision · Ch4"}, {"t": "Which task of advertising focuses on keeping a brand in customers' minds?", "o": ["Distribution", "Packaging", "Recruiting", "Reminding"], "a": 3, "e": "الـ reminding معناه تذكير العميل إنك لسه موجود.", "src": "Final Revision · Ch4"}, {"t": "Advertising should complement the other marketing activities of a business.", "o": ["False", "True"], "a": 1, "e": "الإعلان جزء من الـ mix مش حاجة منفصلة.", "src": "Final Revision · Ch4"}, {"t": "The advertising process includes creating a core message, adapting the ad to the medium, publishing it, and targeting the audience.", "o": ["False", "True"], "a": 1, "e": "ده ترتيب العملية في المحاضرة.", "src": "Final Revision · Ch4"}, {"t": "Personalization means tailoring marketing messages to customers' preferences or behavior.", "o": ["False", "True"], "a": 1, "e": "ده تعريفها (مثال أمازون).", "src": "Final Revision · Ch4"}, {"t": "A company pays a social media platform to display its advertisement. This is:", "o": ["Earned media", "Owned media", "Paid media", "Traditional media"], "a": 2, "e": "دفع للمنصة = paid media.", "src": "Final Revision · Ch4"}, {"t": "Traditional marketing is generally described in the chapter as more dynamic than digital marketing.", "o": ["False", "True"], "a": 0, "e": "الرقمي هو الأكثر ديناميكية ومرونة.", "src": "Final Revision · Ch4"}, {"t": "Content marketing may include blog posts, videos, podcasts, and infographics.", "o": ["False", "True"], "a": 1, "e": "دي أمثلة المحاضرة (Blendtec).", "src": "Final Revision · Ch4"}, {"t": "IKEA's app that lets customers virtually place furniture in their homes is an example of:", "o": ["Cause-related marketing", "Earned media", "Interactive experiences", "Traditional advertising"], "a": 2, "e": "تجربة تفاعلية.", "src": "Final Revision · Ch4"}, {"t": "Digital advertising can include text, images, audio, and video.", "o": ["False", "True"], "a": 1, "e": "دي صيغ المحتوى الرقمي.", "src": "Final Revision · Ch4"}, {"t": "Which strategy uses unusual, surprising, and often low-cost methods to attract attention?", "o": ["Content marketing", "Experiential marketing", "Guerrilla marketing", "Personalization"], "a": 2, "e": "الـ guerrilla marketing.", "src": "Final Revision · Ch4"}, {"t": "A brand partners with social media creators to promote its products. This is:", "o": ["Guerrilla marketing", "Influencer collaboration", "Cause-related marketing", "Exclusivity and scarcity"], "a": 1, "e": "تعاون مع مؤثرين (Daniel Wellington).", "src": "Chapter 4 · Review"}, {"t": "Which is an example of user-generated content (UGC)?", "o": ["A company designs all its advertisements internally", "Customers share reviews and videos featuring a brand", "A brand buys a billboard", "A company sends an internal staff memo"], "a": 1, "e": "محتوى المستخدمين = عملاء بينشروا عن البراند (GoPro).", "src": "Chapter 4 · Review"}]}]};
+const KEY = 'mkt_v1';
+const S = load();
+function load(){ try{ const s=JSON.parse(localStorage.getItem(KEY)); if(s && s.v===1) return s; }catch(e){} return {v:1,done:{},wrong:{},xp:0}; }
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+function updXP(){ document.getElementById('xp').textContent = S.xp + ' XP'; }
+function esc(s){ return String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function qid(ci,qi){ return ci+':'+qi; }
+function chapterStat(ci){
+  const ch=D.chapters[ci]; let done=0;
+  ch.q.forEach((q,qi)=>{ if(S.done[qid(ci,qi)]) done++; });
+  return {done, total:ch.q.length};
+}
+function totalStat(){
+  let done=0,total=0;
+  D.chapters.forEach((ch,ci)=>{ const s=chapterStat(ci); done+=s.done; total+=s.total; });
+  return {done,total};
+}
+function go(view, ci, qi){
+  const app=document.getElementById('app');
+  document.querySelectorAll('.footin button').forEach(b=>b.classList.remove('on'));
+  window.scrollTo(0,0);
+  if(view==='home'){ document.getElementById('navHome').classList.add('on'); app.innerHTML=renderHome(); }
+  else if(view==='chap'){ app.innerHTML=renderChap(ci); }
+  else if(view==='quiz'){ app.innerHTML=renderQuiz(ci, qi||0); }
+  else if(view==='wrong'){ document.getElementById('navWrong').classList.add('on'); app.innerHTML=renderWrong(); }
+  else if(view==='about'){ document.getElementById('navAbout').classList.add('on'); app.innerHTML=renderAbout(); }
+  else if(view==='result'){ app.innerHTML=renderResult(); }
+  else if(view==='exam'){ app.innerHTML=renderExam(); }
+  updXP();
+}
+function renderHome(){
+  const t=totalStat(); const pct = t.total? Math.round(t.done/t.total*100):0;
+  let next=null;
+  for(let ci=0;ci<D.chapters.length;ci++){ const s=chapterStat(ci); if(s.total && s.done<s.total){ next=ci; break; } }
+  let h='';
+  h+='<div class="hero"><div style="font-size:13px;color:var(--acc2);font-weight:800">'+esc(D.course)+'</div>';
+  h+='<h1 style="margin:6px 0 4px">'+esc(D.title)+'</h1>';
+  h+='<p class="small">'+esc(D.sub)+'</p>';
+  h+='<div class="bar"><i style="width:'+pct+'%"></i></div>';
+  h+='<p class="small" style="margin-top:8px">خلصت '+t.done+' من '+t.total+' سؤال · '+pct+'%</p>';
+  if(next!==null){ h+='<button class="btn" onclick="go(\'quiz\','+next+',0)">كمّل من حيث ما وقفت → '+esc(D.chapters[next].name)+'</button>'; }
+  else { h+='<button class="btn" onclick="startExam()">امتحان تجريبي شامل</button>'; }
+  h+='</div>';
+  h+='<h2>العوالم</h2><div class="grid">';
+  D.chapters.forEach((ch,ci)=>{
+    const s=chapterStat(ci); const p=s.total? Math.round(s.done/s.total*100):0;
+    h+='<div class="chap" onclick="go(\'chap\','+ci+')">'
+      +'<div class="ico">'+ch.ico+'</div><div style="flex:1;min-width:0">'
+      +'<div class="nm">'+esc(ch.name)+'</div>'
+      +'<div class="sub">'+esc(ch.sub)+'</div>'
+      +(s.total? '<div class="bar"><i style="width:'+p+'%"></i></div><div class="sub">'+s.done+'/'+s.total+'</div>' : '<div class="sub">شرح بس</div>')
+      +'</div></div>';
+  });
+  h+='</div>';
+  h+='<div class="card"><h3>إزاي تذاكر هنا</h3><ul class="notes">'
+    +'<li>اقرا الشرح في كل عالم، بعدين حل أسئلته.</li>'
+    +'<li>كل سؤال معاه الإجابة والشرح ومصدره من ملفاتك.</li>'
+    +'<li>أي سؤال تغلط فيه بيروح لصفحة <b>الأخطاء</b> — راجعه قبل الامتحان.</li>'
+    +'<li>في الآخر اعمل <b>امتحان</b> تجريبي عشوائي.</li></ul></div>';
+  return h;
+}
+function renderChap(ci){
+  const ch=D.chapters[ci]; const s=chapterStat(ci);
+  let h='<button class="btn ghost small" onclick="go(\'home\')">← كل العوالم</button>';
+  h+='<h1>'+ch.ico+' '+esc(ch.name)+'</h1><p class="small">'+esc(ch.sub)+'</p>';
+  h+='<div class="card">'+ch.body+'</div>';
+  if(ch.files && ch.files.length){
+    h+='<h3>ملفاتك الأصلية</h3><p class="small">من DULMS — بتفتح بحسابك على المنصة.</p><div class="files">';
+    ch.files.forEach(f=>{ h+='<div class="file"><span>📄</span><span class="fn">'+esc(f.n)+'</span>'
+      +(f.u? '<a class="btn ghost small" href="'+esc(f.u)+'" target="_blank" rel="noopener">افتح</a>' : '')
+      +'</div>'; });
+    h+='</div>';
+  }
+  if(s.total){
+    h+='<div class="navrow"><button class="btn" onclick="go(\'quiz\','+ci+',0)">اختبر نفسك ('+s.total+' سؤال)</button>'
+      +'<button class="btn ghost" onclick="startChapExam('+ci+')">امتحان سريع</button></div>';
+  }
+  return h;
+}
+function renderQuiz(ci, qi){
+  const ch=D.chapters[ci];
+  if(!ch.q.length) return '<p>مفيش أسئلة هنا.</p>';
+  const q=ch.q[qi]; const id=qid(ci,qi);
+  let h='<button class="btn ghost small" onclick="go(\'chap\','+ci+')">← '+esc(ch.name)+'</button>';
+  h+='<div class="q"><div class="qtext">'+esc(q.t)+'<span class="tag src">'+esc(q.src)+'</span></div>';
+  const order=q.o.map((_,i)=>i);
+  const rot=(qi*3+1)%q.o.length; const ord=order.slice(rot).concat(order.slice(0,rot));
+  ord.forEach(i=>{
+    h+='<button class="opt" data-i="'+i+'" onclick="answer(this,'+ci+','+qi+','+i+')">'+esc(q.o[i])+'</button>';
+  });
+  h+='<div class="exp" id="exp"><div id="exptxt"></div></div>';
+  h+='<div class="navrow" id="qnav"></div></div>';
+  return h;
+}
+function answer(el, ci, qi, i){
+  const ch=D.chapters[ci]; const q=ch.q[qi]; const id=qid(ci,qi);
+  const box=el.parentElement;
+  box.querySelectorAll('.opt').forEach(b=>b.disabled=true);
+  const correct=q.a;
+  box.querySelectorAll('.opt').forEach(b=>{
+    const bi=parseInt(b.dataset.i,10);
+    if(bi===correct) b.classList.add('correct');
+  });
+  const ok = i===correct;
+  if(!ok) el.classList.add('wrong');
+  const exp=document.getElementById('exp');
+  exp.classList.add('show');
+  document.getElementById('exptxt').innerHTML = (ok? '<span class="ok">صح ✔</span>' : '<span class="no">غلط ✘</span> — الصح: <b>'+esc(q.o[correct])+'</b>')
+    + '<div style="margin-top:6px">'+esc(q.e)+'</div>';
+  if(!S.done[id]){ S.done[id]=1; if(ok) S.xp+=10; else S.xp+=2; }
+  if(ok){ delete S.wrong[id]; } else { S.wrong[id]=1; }
+  save(); updXP();
+  const nav=document.getElementById('qnav');
+  const last = qi+1>=ch.q.length;
+  nav.innerHTML = '<button class="btn" onclick="go(\'quiz\','+ci+','+Math.min(qi+1,ch.q.length-1)+')">'+(last?'آخر سؤال':'السؤال اللي بعده →')+'</button>'
+    + '<button class="btn ghost" onclick="go(\'chap\','+ci+')">خلصت</button>';
+  if(last) nav.innerHTML = '<button class="btn" onclick="go(\'home\')">خلصت العالم 🎉</button><button class="btn ghost" onclick="go(\'wrong\')">راجع أخطائك</button>';
+}
+function renderWrong(){
+  const items=[];
+  D.chapters.forEach((ch,ci)=>ch.q.forEach((q,qi)=>{ if(S.wrong[qid(ci,qi)]) items.push({ci,qi,ch,q}); }));
+  if(!items.length) return '<h2>مفيش أخطاء</h2><p class="small">لسه مفيش سؤال غلطت فيه. كمّل أسئلة العوالم.</p>';
+  let h='<h1>الأخطاء ('+items.length+')</h1><p class="small">دي الأسئلة اللي غلطت فيها — راجعها كلها قبل الامتحان.</p>';
+  items.forEach(({ci,qi,ch,q})=>{
+    h+='<div class="q"><div class="qtext">'+esc(q.t)+'<span class="tag src">'+esc(q.src)+'</span></div>';
+    q.o.forEach((o,i)=>{ h+='<div class="opt" style="'+(i===q.a?'border-color:var(--ok);background:rgba(57,185,122,.14)':'')+'">'+esc(o)+(i===q.a?' ✔':'')+'</div>'; });
+    h+='<div class="exp show">'+esc(q.e)+'</div>';
+    h+='<div class="navrow"><button class="btn small" onclick="go(\'quiz\','+ci+','+qi+')">حلها تاني</button></div></div>';
+  });
+  return h;
+}
+function renderAbout(){
+  let h='<h1>المصدر والملفات</h1>';
+  h+='<div class="card"><p>'+esc(D.about)+'</p></div>';
+  h+='<div class="card"><h3>قاعدة المحتوى</h3><p class="small">كل سؤال هنا مكتوب مصدره من ملفاتك: اسم المحاضرة أو الشيت أو ملف المراجعة. مفيش حاجة من برة المادة. الأسئلة الإضافية (لو موجودة) متعلَّمة بكلمة <b>إضافي</b> و هي مش من ملفاتك.</p></div>';
+  h+='<div class="card"><h3>العوالم</h3>';
+  D.chapters.forEach(ch=>{ h+='<p><b>'+ch.ico+' '+esc(ch.name)+'</b> — '+esc(ch.sub)+'</p>'; });
+  h+='</div>';
+  h+='<div class="card"><h3>إعادة التصفير</h3><button class="btn ghost small" onclick="if(confirm(\'هتمسح كل التقدم؟\')){localStorage.removeItem(KEY);location.reload();}">امسح تقدمي</button></div>';
+  return h;
+}
+let EXAM=null;
+function startExam(){ EXAM={list:shuffle(allQuestions()).slice(0,20), idx:0, right:0, answered:false}; go('exam'); }
+function startChapExam(ci){ EXAM={list:shuffle(D.chapters[ci].q.map((q,qi)=>({ci,qi,q}))).slice(0,10), idx:0, right:0, answered:false}; go('exam'); }
+function allQuestions(){ const a=[]; D.chapters.forEach((ch,ci)=>ch.q.forEach((q,qi)=>a.push({ci,qi,q}))); return a; }
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function renderExam(){
+  if(!EXAM || !EXAM.list.length) return '<p>مفيش أسئلة.</p>';
+  const it=EXAM.list[EXAM.idx]; const q=it.q;
+  let h='<div class="pill">سؤال '+(EXAM.idx+1)+' من '+EXAM.list.length+'</div>';
+  h+='<div class="q"><div class="qtext">'+esc(q.t)+'<span class="tag src">'+esc(q.src)+'</span></div>';
+  const rot=(EXAM.idx*3+1)%q.o.length; const ord=q.o.map((_,i)=>i); const order=ord.slice(rot).concat(ord.slice(0,rot));
+  order.forEach(i=>{ h+='<button class="opt" data-i="'+i+'" onclick="examAnswer(this,'+i+')">'+esc(q.o[i])+'</button>'; });
+  h+='<div class="exp" id="exp"><div id="exptxt"></div></div><div class="navrow" id="qnav"></div></div>';
+  return h;
+}
+function examAnswer(el,i){
+  if(EXAM.answered) return; EXAM.answered=true;
+  const q=EXAM.list[EXAM.idx].q; const box=el.parentElement;
+  box.querySelectorAll('.opt').forEach(b=>{ b.disabled=true; if(parseInt(b.dataset.i,10)===q.a) b.classList.add('correct'); });
+  const ok=i===q.a; if(!ok) el.classList.add('wrong'); else EXAM.right++;
+  const id=qid(EXAM.list[EXAM.idx].ci, EXAM.list[EXAM.idx].qi);
+  if(!S.done[id]){ S.done[id]=1; S.xp += ok?10:2; }
+  if(!ok) S.wrong[id]=1; else delete S.wrong[id];
+  save(); updXP();
+  document.getElementById('exp').classList.add('show');
+  document.getElementById('exptxt').innerHTML=(ok?'<span class="ok">صح ✔</span>':'<span class="no">غلط ✘</span> — الصح: <b>'+esc(q.o[q.a])+'</b>')+'<div style="margin-top:6px">'+esc(q.e)+'</div>';
+  const last=EXAM.idx+1>=EXAM.list.length;
+  document.getElementById('qnav').innerHTML='<button class="btn" onclick="examNext()">'+(last?'النتيجة':'التالي →')+'</button>';
+}
+function examNext(){ EXAM.idx++; EXAM.answered=false; if(EXAM.idx>=EXAM.list.length){ go('result'); } else { go('exam'); } }
+function renderResult(){
+  const pct=Math.round(EXAM.right/EXAM.list.length*100);
+  return '<div class="card center"><h2>النتيجة</h2><div class="score">'+pct+'%</div>'
+    +'<p>'+EXAM.right+' صح من '+EXAM.list.length+'</p>'
+    +'<p class="small">'+(pct>=80?'ممتاز — جاهز للامتحان.':(pct>=50?'كويس، بس راجع الأخطاء.':'راجع الشرح تاني و حل الأسئلة.'))+'</p>'
+    +'<div class="navrow" style="justify-content:center"><button class="btn" onclick="startExam()">امتحان تاني</button>'
+    +'<button class="btn ghost" onclick="go(\'wrong\')">الأخطاء</button>'
+    +'<button class="btn ghost" onclick="go(\'home\')">العوالم</button></div></div>';
+}
+if('serviceWorker' in navigator){ navigator.serviceWorker.register('./sw.js').catch(()=>{}); }
+go('home');
+</script>
+</body>
+</html>
